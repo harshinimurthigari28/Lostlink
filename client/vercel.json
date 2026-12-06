@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/api/:path*", "destination": "https://lostlink-api-w0xl.onrender.com/api/:path*" },
+    { "source": "/uploads/:path*", "destination": "https://lostlink-api-w0xl.onrender.com/uploads/:path*" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
